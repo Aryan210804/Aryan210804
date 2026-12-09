@@ -1,61 +1,302 @@
-\# Aryan Kumar
 
-\*\*AI/ML Student | Python Developer | Full-Stack Development\*\*
+<!-- ==================== PROFILE HEADER ==================== -->
 
-I am an AI and Machine Learning student interested in building practical software solutions using Python, data analysis, machine learning, and web technologies. I focus on developing projects that combine problem-solving, data-driven insights, and clean application design.
+<h1 align="center">Hi, I'm Aryan Kumar</h1>
 
-\- \*\*Currently learning:\*\* Machine Learning, Flask, and full-stack development
-\- \*\*Technical interests:\*\* AI/ML, data analytics, and backend development
-\- \*\*Open to:\*\* Collaborative projects, open-source contributions, and learning opportunities
+<h3 align="center">AI/ML Student | Python Developer | Data Science Enthusiast</h3>
 
-\### Connect
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Aryan210804&style=for-the-badge&color=0e75b6" alt="Profile Views" />
+</p>
 
-[![GitHub]\([https://img.shields.io/badge/GitHub-Aryan210804-181717?style=flat&logo=github)\](https://github.com/Aryan210804](https://img.shields.io/badge/GitHub-Aryan210804-181717?style=flat\&logo=github\)]\(https://github.com/Aryan210804))
-[![LinkedIn]\([https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)\](https://www.linkedin.com/in/aryan-kumar-487953297/](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat\&logo=linkedin\)]\(https://www.linkedin.com/in/aryan-kumar-487953297/))
-[![Email]\([https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)\](mailto:aryankumar735588@gmail.com](https://img.shields.io/badge/Email-Contact-EA4335?style=flat\&logo=gmail\&logoColor=white\)]\(mailto:aryankumar735588@gmail.com))
+<p align="center">
+  <a href="https://github.com/Aryan210804">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/aryan-kumar-487953297/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:aryankumar735588@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-\### Tech Stack
+---
 
-\*\*Languages\*\*
+<!-- ==================== ABOUT ME ==================== -->
 
-![Python]\([https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white))
-![JavaScript]\([https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black))
-![HTML5]\([https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white))
-![CSS3]\([https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat\&logo=css3\&logoColor=white))
-![R]\([https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white](https://img.shields.io/badge/R-276DC3?style=flat\&logo=r\&logoColor=white))
+## About Me
 
-\*\*Frameworks and Data Tools\*\*
+I am a **B.Tech Data Science student** interested in developing practical software solutions using Python, Artificial Intelligence, Machine Learning, Data Analytics, and Full-Stack Development.
 
-![Flask]\([https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=flat\&logo=flask\&logoColor=white))
-![Pandas]\([https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white))
-![NumPy]\([https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white))
-![Matplotlib]\([https://img.shields.io/badge/Matplotlib-11557C?style=flat](https://img.shields.io/badge/Matplotlib-11557C?style=flat))
+I enjoy building applications that combine intelligent systems, data-driven insights, and effective software engineering. My focus is on continuously improving my technical skills and developing solutions to real-world problems.
 
-\*\*Database and Development Tools\*\*
+- Currently pursuing: B.Tech in Data Science
+- Interested in: Artificial Intelligence and Machine Learning
+- Working with: Python, Data Analytics, and Web Technologies
+- Exploring: Backend Development and Full-Stack Applications
+- Goal: Build scalable, intelligent, and practical software solutions.
 
-![MySQL]\([https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white))
-![Git]\([https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white))
-![GitHub]\([https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white))
-![Figma]\([https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white](https://img.shields.io/badge/Figma-F24E1E?style=flat\&logo=figma\&logoColor=white))
+---
 
-\### Featured Projects
+<!-- ==================== CURRENT LEARNING ==================== -->
 
-Explore my repositories for projects involving Python development, data analysis, machine learning, and web applications.
+## Currently Learning
 
-[![Repositories]\([https://img.shields.io/badge/View_All_Repositories-181717?style=flat&logo=github&logoColor=white)\](https://github.com/Aryan210804?tab=repositories](https://img.shields.io/badge/View_All_Repositories-181717?style=flat\&logo=github\&logoColor=white\)]\(https://github.com/Aryan210804?tab=repositories))
+- Machine Learning and Artificial Intelligence
+- Data Science and Statistical Analysis
+- Flask and Backend Development
+- Full-Stack Development
+- Data Visualization and Data Processing
 
-\### GitHub Statistics
+---
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Aryan210804&show_icons=true&hide_border=true&theme=default&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Aryan210804\&show_icons=true\&hide_border=true\&theme=default\&rank_icon=github)" alt="GitHub statistics" />
-\</p>
+<!-- ==================== TECHNICAL SKILLS ==================== -->
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan210804&layout=compact&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan210804\&layout=compact\&hide_border=true\&theme=default)" alt="Most used programming languages" />
-\</p>
+## Technical Skills
 
-\---
+### Programming Languages
 
-\*Building, learning, and improving through code.\*
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+</p>
 
+### Frameworks and Data Science
 
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+</p>
+
+### Database and Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+</p>
+
+---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## Featured Projects
+
+I work on projects involving Python development, data analytics, machine learning, and web application development.
+
+| Project | Description | Repository |
+|---|---|---|
+| LearnX | Multi-course learning platform | [View Project](https://github.com/Aryan210804/LearnX) |
+| Face Detection | Computer vision and face detection project | [View Project](https://github.com/Aryan210804/face-detection-with-aryan) |
+| BMI Calculator | Web-based BMI calculator | [View Project](https://github.com/Aryan210804/BMI-Calculator) |
+
+<p align="center">
+  <a href="https://github.com/Aryan210804?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
+  </a>
+</p>
+
+---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+## GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Aryan210804&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="Aryan's GitHub Statistics"
+    width="49%"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan210804&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Programming Languages"
+    width="41%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Aryan210804&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="65%"
+  />
+</p>
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## Connect With Me
+
+I am interested in connecting with developers, collaborating on technical projects, and contributing to open-source initiatives.
+
+<p align="center">
+  <a href="https://github.com/Aryan210804">GitHub</a> •
+  <a href="https://www.linkedin.com/in/aryan-kumar-487953297/">LinkedIn</a> •
+  <a href="mailto:aryankumar735588@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <b>Building, Learning, and Improving Through Code.</b>
+</p>
+
+<!-- ==================== PROFILE HEADER ==================== -->
+
+<h1 align="center">Hi, I'm Aryan Kumar</h1>
+
+<h3 align="center">AI/ML Student | Python Developer | Data Science Enthusiast</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Aryan210804&style=for-the-badge&color=0e75b6" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Aryan210804">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/aryan-kumar-487953297/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:aryankumar735588@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+<!-- ==================== ABOUT ME ==================== -->
+
+## About Me
+
+I am a **B.Tech Data Science student** interested in developing practical software solutions using Python, Artificial Intelligence, Machine Learning, Data Analytics, and Full-Stack Development.
+
+I enjoy building applications that combine intelligent systems, data-driven insights, and effective software engineering. My focus is on continuously improving my technical skills and developing solutions to real-world problems.
+
+- Currently pursuing: B.Tech in Data Science
+- Interested in: Artificial Intelligence and Machine Learning
+- Working with: Python, Data Analytics, and Web Technologies
+- Exploring: Backend Development and Full-Stack Applications
+- Goal: Build scalable, intelligent, and practical software solutions.
+
+---
+
+<!-- ==================== CURRENT LEARNING ==================== -->
+
+## Currently Learning
+
+- Machine Learning and Artificial Intelligence
+- Data Science and Statistical Analysis
+- Flask and Backend Development
+- Full-Stack Development
+- Data Visualization and Data Processing
+
+---
+
+<!-- ==================== TECHNICAL SKILLS ==================== -->
+
+## Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+</p>
+
+### Frameworks and Data Science
+
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+</p>
+
+### Database and Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+</p>
+
+---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## Featured Projects
+
+I work on projects involving Python development, data analytics, machine learning, and web application development.
+
+| Project | Description | Repository |
+|---|---|---|
+| LearnX | Multi-course learning platform | [View Project](https://github.com/Aryan210804/LearnX) |
+| Face Detection | Computer vision and face detection project | [View Project](https://github.com/Aryan210804/face-detection-with-aryan) |
+| BMI Calculator | Web-based BMI calculator | [View Project](https://github.com/Aryan210804/BMI-Calculator) |
+
+<p align="center">
+  <a href="https://github.com/Aryan210804?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
+  </a>
+</p>
+
+---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+## GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Aryan210804&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="Aryan's GitHub Statistics"
+    width="49%"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan210804&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Programming Languages"
+    width="41%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Aryan210804&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="65%"
+  />
+</p>
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## Connect With Me
+
+I am interested in connecting with developers, collaborating on technical projects, and contributing to open-source initiatives.
+
+<p align="center">
+  <a href="https://github.com/Aryan210804">GitHub</a> •
+  <a href="https://www.linkedin.com/in/aryan-kumar-487953297/">LinkedIn</a> •
+  <a href="mailto:aryankumar735588@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <b>Building, Learning, and Improving Through Code.</b>
+</p>
